@@ -1,0 +1,12 @@
+.btn {
+  display: inline-block;
+  background-image: linear-gradient(#a10d0d, #550000 );
+  padding: 15px 25px;
+  color: white;
+  border-radius: 40px;
+  box-shadow: 2px 2px 5px rgb(52, 50, 50);
+}
+
+.btn:hover {
+  background-image: linear-gradient(#a10d0d, #a10d0d );
+}
